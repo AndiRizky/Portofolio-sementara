@@ -1,0 +1,218 @@
+/* RESET DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f9; /* Warna latar belakang lembut */
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+/* HEADER DAN NAVIGASI */
+header {
+    background: #333;
+    color: #fff;
+    padding-top: 15px;
+    min-height: 70px;
+    border-bottom: #ff1100 3px solid; /* Aksen warna */
+    position: sticky; /* Agar navigasi tetap terlihat saat scroll */
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    float: left;
+    margin: 0;
+    font-size: 24px;
+}
+
+header nav {
+    float: right;
+    margin-top: 10px;
+}
+
+header ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+header li {
+    display: inline;
+    padding: 0 20px 0 20px;
+}
+
+header a {
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+header a:hover {
+    color: #ff1100;
+}
+
+/* SECTION UMUM */
+section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+/* HERO SECTION */
+.hero {
+    background: #fff;
+    color: #333;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column; /* Mengatur item secara vertikal */
+    align-items: center;
+    justify-content: center;
+}
+
+.hero img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    /* border: 5px solid #007bff; <-- BARIS INI DIHAPUS UNTUK MENGHILANGKAN BORDER */
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+}
+
+.btn {
+    display: inline-block;
+    background: #ff1100;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #ff1100;
+}
+
+/* PROYEK SECTION */
+.proyek {
+    background: #e9e9e9;
+}
+
+.proyek-grid {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; /* Ubah ke center agar lebih rapi */
+    gap: 30px; /* Jarak antar kotak lebih besar */
+    margin-top: 30px;
+}
+
+.proyek-item {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Bayangan lebih jelas */
+    width: 300px; /* Ukuran kotak proyek yang tetap */
+    text-align: center;
+    overflow: hidden; /* Memastikan gambar tidak keluar dari kotak */
+}
+
+/* STYLING UNTUK GAMBAR DI DALAM PROYEK */
+.proyek-item img {
+    width: 100%; /* Gambar memenuhi lebar item */
+    height: 200px; /* Tinggi gambar yang seragam */
+    object-fit: cover; /* Memastikan gambar memenuhi ruang tanpa terdistorsi */
+    margin-bottom: 15px;
+}
+
+.proyek-item h3 {
+    color: #ff1100;
+    margin: 0 15px 5px 15px;
+}
+
+.proyek-item p {
+    padding: 0 15px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.proyek-item a {
+    display: block; /* Membuat tautan memenuhi lebar */
+    background-color: #f0f0f0;
+    color: #ff1100;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    transition: background-color 0.3s;
+}
+
+.proyek-item a:hover {
+    background-color: #ddd;
+}
+
+/* FOOTER */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 30px 0;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #ff1100;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* MEDIA QUERIES (Untuk tampilan responsif) */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+    }
+
+    header h1, header nav {
+        float: none;
+        text-align: center;
+    }
+
+    header nav ul {
+        padding: 10px 0;
+    }
+
+    header li {
+        display: block;
+        padding: 5px 0;
+    }
+    
+    .proyek-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+}
